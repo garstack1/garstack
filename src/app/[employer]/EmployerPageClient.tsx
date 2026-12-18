@@ -101,7 +101,7 @@ export default function EmployerPageClient({ page, employerSlug }: Props) {
         <section className="py-20 border-b border-ink-200">
           <div className="container-site max-w-3xl">
             <p className="label-tag mb-6">A note for {page.employerName}</p>
-            <p className="text-display text-2xl md:text-3xl text-ink-900 leading-relaxed italic">
+            <p className="font-body text-lg md:text-xl text-ink-900 leading-relaxed">
               &ldquo;{page.customMessage}&rdquo;
             </p>
           </div>
