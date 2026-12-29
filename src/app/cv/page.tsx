@@ -23,13 +23,13 @@ const EXPERIENCE = [
     ],
   },
   {
-    title: 'Principal Technical Product Trainer',
+    title: 'Professional Services Training Specialist',
     company: 'DocuSign',
     period: 'Jan 2020 - Apr 2024',
     location: 'Dublin, Ireland',
     highlights: [
       'Led global enablement for advanced product audiences - specialising in Contract Lifecycle Management, Salesforce integration, and the DocuSign eSignature Apex Toolkit.',
-      'Architected and launched the DocuSign Certification Program, defining learning objectives, assessment criteria and curriculum structure.',
+      'Co-authored the proctored DocuSign CLM Advanced Workflow certification exam as one of an 8-person team, writing about 20 questions and reviewing about 20 more.',
       'Partnered with Professional Services as Training Project Manager to design customised training solutions for each new enterprise customer implementation.',
       'Mentored and coached global trainers in advanced delivery techniques, product depth and instructional design strategy.',
       'Delivered high-impact live sessions, workshops and certification prep programmes driving product adoption across implementation partners and enterprise administrators.',
