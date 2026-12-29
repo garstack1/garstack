@@ -48,8 +48,8 @@ const EXPERIENCE = [
     ],
   },
   {
-    title: 'Software Development Trainer',
-    company: 'Eden Training',
+    title: 'Java Trainer and Course Designer (Contract)',
+    company: 'Self-Employed',
     period: 'Sep 2016 - Mar 2017',
     location: 'Dublin, Ireland',
     highlights: [
