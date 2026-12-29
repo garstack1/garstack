@@ -3,7 +3,7 @@
 import { useEffect } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
-import { trackEmployerVisit, trackCVDownload } from '@/lib/analytics'
+import { trackEmployerVisit } from '@/lib/analytics'
 import posthog from 'posthog-js'
 import { urlFor } from '@/lib/sanity'
 import type { EmployerPage } from '@/lib/sanity'
@@ -73,22 +73,6 @@ export default function EmployerPageClient({ page, employerSlug }: Props) {
             {page.heroSubline}
           </p>
           <div className="flex flex-wrap gap-4">
-            <a
-              href="/cv/garrett-stack-cv.pdf"
-              download
-              onClick={() => {
-                trackCVDownload(employerSlug)
-                posthog.capture('cv_downloaded', {
-                  employer:      page.employerName,
-                  employer_slug: employerSlug,
-                  role_type:     page.roleType,
-                })
-              }}
-              className="btn-primary"
-            >
-              Download CV
-              <span className="text-signal">↓</span>
-            </a>
             <Link href="/contact" className="btn-outline border-ink-600 text-slate-site hover:bg-slate-site hover:text-ink-900">
               Get in touch
             </Link>
@@ -220,14 +204,6 @@ export default function EmployerPageClient({ page, employerSlug }: Props) {
             </div>
             <div className="flex gap-4">
               <Link href="/cv" className="btn-outline">View full CV</Link>
-              <a
-                href="/cv/garrett-stack-cv.pdf"
-                download
-                onClick={() => trackCVDownload(employerSlug)}
-                className="btn-primary"
-              >
-                Download PDF
-              </a>
             </div>
           </div>
         </section>

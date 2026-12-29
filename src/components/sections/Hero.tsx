@@ -81,7 +81,7 @@ export default function Hero() {
             <span className="text-signal">→</span>
           </Link>
           <Link href="/cv" className="btn-outline">
-            Download CV
+            View CV
           </Link>
         </div>
       </div>
