@@ -69,13 +69,22 @@ const EXPERIENCE = [
       'Collaborated with engineering and product teams to resolve complex cases and improve product reliability.',
     ],
   },
-
-
+  {
+    title: 'Technical Trainer and Consultant',
+    company: 'Autodesk and Autodesk Partners',
+    period: 'Earlier career',
+    location: 'Ireland and EMEA',
+    highlights: [
+      'Delivered about 20 week-long face-to-face courses to customers and partners in countries including the UK, Greece, Slovenia, South Africa and the UAE.',
+      'Trained users on an enterprise Web GIS application and the Autodesk API.',
+      'Took about 5 customer implementations through to go-live.',
+    ],
+  },
 ]
 
 const EDUCATION = [
   {
-    qualification: 'Higher National Diploma (Level 8)',
+    qualification: 'Higher Diploma (Level 8)',
     field: 'Cloud Computing',
     institution: 'Munster Technological University',
     grade: 'First Class',
@@ -93,7 +102,7 @@ const EDUCATION = [
     grade: 'First Class',
   },
   {
-    qualification: 'Higher National Diploma (Level 8)',
+    qualification: 'Higher Diploma (Level 8)',
     field: 'Computer Science',
     institution: 'University College Cork',
     grade: 'First Class',
