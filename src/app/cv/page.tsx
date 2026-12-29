@@ -82,7 +82,7 @@ const EDUCATION = [
   },
   {
     qualification: 'Master of Science (Level 9)',
-    field: 'Computer Science - Interactive Media',
+    field: 'Computer Science (Interactive Media)',
     institution: 'University College Cork',
     grade: '2.1',
   },
